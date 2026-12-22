@@ -1,37 +1,43 @@
-# Marden Melo
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/wall-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/wall-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wall-dark.svg">
+  <img src="assets/wall-light.svg" width="100%" alt="Marden Melo, above a wall of blue and yellow tiles drawn from one year of GitHub contributions">
+</picture>
 
-I build products end to end in TypeScript: the API, the web panel and the app people install on their phones. Most of my work happens at **Discode**, in Brazil.
+<sub>Each tile is one day of my year on GitHub, up to 22 December 2026. More contributions, more ink. Yellow marks the days with 150 or more.</sub>
 
-Nearly all of it lives in private repositories, so here is what is behind the green squares.
+I build products end to end in TypeScript: the API, the web panel and the app people install on their phones. I work at [Discode](https://discode.com.br), in Brazil.
 
-### What I work on
+## What I'm building
 
-**AI employees for companies.** Ozryn is a modular platform with its own core, gateway, inference and speech services, plus a mobile app.
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/work-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/work-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <img src="assets/work-light.svg" width="100%" alt="AI employees: core, inference, speech and app. Live video: meetings on web, iOS and Android. Payments: gateway, panels and POS apps.">
+</picture>
 
-**Real-time video.** A meeting product with web, API and native apps, built on LiveKit and WebRTC.
+## What I build with
 
-**Payments.** Gateway orchestration, merchant panels and point-of-sale apps.
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="TypeScript, React, Expo, Next.js, Node.js, Fastify, Zod, PostgreSQL, Prisma, Redis, Docker, LiveKit, WebRTC, Go, Python, Solidity">
+</picture>
 
-### Tools I reach for
+## Open source
 
-| Layer | In production |
-| :-- | :-- |
-| Mobile | React Native, Expo, Reanimated, Skia |
-| Web | React, Next.js |
-| API | Node.js, Fastify, Zod, BullMQ |
-| Data | PostgreSQL, Prisma, Redis |
-| Real time | LiveKit, WebRTC, WebSocket |
-| Infra | Docker, AWS S3 and SES |
+Merged in [Domain Connect](https://github.com/Domain-Connect/Templates), the open protocol for one-click DNS setup:
 
-I also write Go, Python and Solidity when the problem asks for it.
+- [Mail template with one-click DNS records](https://github.com/Domain-Connect/Templates/pull/3361)
+- [SPF by include and SES proof](https://github.com/Domain-Connect/Templates/pull/3468)
 
-### Open source
-
-- [Domain-Connect/Templates#3361](https://github.com/Domain-Connect/Templates/pull/3361): mail template for one-click DNS setup, merged
-- [Domain-Connect/Templates#3468](https://github.com/Domain-Connect/Templates/pull/3468): SPF by include and SES proof, merged
-
-### Em português
+## Em português
 
 Desenvolvo produtos completos em TypeScript: API, painel web e aplicativo. Se você trabalha com React Native, Fastify ou vídeo em tempo real, vamos conversar.
 
-[LinkedIn](https://www.linkedin.com/in/mardenmelodev) · [Email](mailto:mardenmelo1@gmail.com)
+<a href="https://www.linkedin.com/in/mardenmelodev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+<a href="mailto:mardenmelo1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="150" alt="Email"></picture></a>
+<a href="https://discode.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/discode-dark.svg"><img src="assets/discode-light.svg" width="150" alt="Discode"></picture></a>
