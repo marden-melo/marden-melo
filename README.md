@@ -1,30 +1,28 @@
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/wall-mobile-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/wall-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wall-dark.svg">
-  <img src="assets/wall-light.svg" width="100%" alt="Marden Melo, above a wall of blue and yellow tiles drawn from one year of GitHub contributions">
-</picture>
+<img src="assets/year.webp" width="100%" alt="A year of GitHub contributions as a field of metal blocks, dark steel on most days and copper on the busiest ones">
 
-<sub>Each tile is one day of my year on GitHub, up to 22 December 2026. More contributions, more ink. Yellow marks the days with 150 or more.</sub>
+<sub>My last year on GitHub, one block per day, up to 22 December 2026. The taller the block, the busier the day. Copper marks 150 contributions or more.</sub>
 
 I build products end to end in TypeScript: the API, the web panel and the app people install on their phones. I work at [Discode](https://discode.com.br), in Brazil.
 
 ## What I'm building
 
-<picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/work-mobile-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/work-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img src="assets/work-light.svg" width="100%" alt="AI employees: core, inference, speech and app. Live video: meetings on web, iOS and Android. Payments: gateway, panels and POS apps.">
-</picture>
+<img src="assets/ai.webp" width="100%" alt="Close-up of an AI processor on a circuit board">
+
+**AI employees.** The agent core, model inference and speech, plus the app where people talk to them.
+
+<img src="assets/video.webp" width="100%" alt="Camera lens on a dark table, with warm light on the metal ring">
+
+**Live video.** Real-time meetings on the web, iOS and Android.
+
+<img src="assets/payments.webp" width="100%" alt="Three brushed metal payment cards, black, copper and silver">
+
+**Payments.** The gateway, the panels that run it and the apps on card machines.
 
 ## What I build with
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
-  <source media="(max-width: 640px)" srcset="assets/stack-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="TypeScript, React, Expo, Next.js, Node.js, Fastify, Zod, PostgreSQL, Prisma, Redis, Docker, LiveKit, WebRTC, Go, Python, Solidity">
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile.webp">
+  <img src="assets/stack.webp" width="100%" alt="Keyboard with a logo on each key: TypeScript, React, Expo, Next.js, Node.js, Fastify, Zod, PostgreSQL, Prisma, Redis, Docker, LiveKit, WebRTC, Go, Python and Solidity">
 </picture>
 
 ## Open source
@@ -38,6 +36,4 @@ Merged in [Domain Connect](https://github.com/Domain-Connect/Templates), the ope
 
 Desenvolvo produtos completos em TypeScript: API, painel web e aplicativo. Se você trabalha com React Native, Fastify ou vídeo em tempo real, vamos conversar.
 
-<a href="https://www.linkedin.com/in/mardenmelodev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
-<a href="mailto:mardenmelo1@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="150" alt="Email"></picture></a>
-<a href="https://discode.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/discode-dark.svg"><img src="assets/discode-light.svg" width="150" alt="Discode"></picture></a>
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/mardenmelodev) ou por [email](mailto:mardenmelo1@gmail.com).
