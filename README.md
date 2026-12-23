@@ -27,6 +27,10 @@ I build products end to end in TypeScript: the API, the web panel and the app pe
 
 ## Open source
 
+<a href="https://github.com/marden-melo/hangup"><img src="assets/hangup.webp" width="100%" alt="Hangup: an orange Brazilian payphone on a blue wall, with the handset off the hook"></a>
+
+**[Hangup](https://github.com/marden-melo/hangup).** Breaks MCP connections on purpose and measures how long your AI agent stays stuck. Try it with `npx hangup`. There are [open tasks](https://github.com/marden-melo/hangup/issues) if you want to help.
+
 Merged in [Domain Connect](https://github.com/Domain-Connect/Templates), the open protocol for one-click DNS setup:
 
 - [Mail template with one-click DNS records](https://github.com/Domain-Connect/Templates/pull/3361)
