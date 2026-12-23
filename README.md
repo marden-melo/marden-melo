@@ -15,7 +15,10 @@ I work with TypeScript, React, React Native, Expo, Next.js, Node.js, Fastify, Po
 ## Open source
 
 - **[Hangup](https://github.com/marden-melo/hangup).** Breaks MCP connections on purpose and measures how long your AI agent stays stuck. Try it with `npx hangup`. There are [open tasks](https://github.com/marden-melo/hangup/issues) if you want to help.
-- **[maquininha](https://github.com/marden-melo/maquininha).** A fake Mercado Pago and Asaas on your computer, to test Pix, cards and payment notices without an account. Try it with `npx maquininha`.
+- **[maquininha](https://github.com/marden-melo/maquininha).** A fake Mercado Pago and Asaas on your computer, to test Pix, monthly Pix subscriptions, cards and payment notices without an account. Try it with `npx maquininha`.
+- **[daylater](https://github.com/marden-melo/daylater).** Runs any Node.js app as if it were another date, to see what happens when a trial ends or a subscription renews. Try it with `npx daylater +31d npm run dev`.
+- **[notinha](https://github.com/marden-melo/notinha).** A fake version of Brazil's national service invoice API on your computer, to test what your system does when the answer never arrives. Try it with `npx notinha`.
+- **[kyberscope](https://github.com/marden-melo/kyberscope).** Shows which connections of a Node.js app already use post-quantum key exchange, and why the others don't.
 - **[pagou](https://github.com/marden-melo/pagou).** Receives payment notices from seven services used in Brazil, checks each one with the provider and runs your code once per payment.
 - **[cnpj-com-letra](https://github.com/marden-melo/cnpj-com-letra).** Tells you whether a running system accepts the new Brazilian company number, which can now have letters. Try it with `npx cnpj-com-letra demo`.
 - **[Domain Connect](https://github.com/Domain-Connect/Templates).** Two templates merged in the open protocol for one-click DNS setup: [mail records](https://github.com/Domain-Connect/Templates/pull/3361) and [SPF with SES proof](https://github.com/Domain-Connect/Templates/pull/3468).
