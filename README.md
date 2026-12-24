@@ -14,6 +14,8 @@ I work with TypeScript, React, React Native, Expo, Next.js, Node.js, Fastify, Po
 
 ## Open source
 
+See them all at **[marden-melo.github.io](https://marden-melo.github.io)**, a building with one room for each tool.
+
 - **[Hangup](https://github.com/marden-melo/hangup).** Breaks MCP connections on purpose and measures how long your AI agent stays stuck. Try it with `npx hangup`. There are [open tasks](https://github.com/marden-melo/hangup/issues) if you want to help.
 - **[maquininha](https://github.com/marden-melo/maquininha).** A fake Mercado Pago and Asaas on your computer, to test Pix, monthly Pix subscriptions, cards and payment notices without an account. Try it with `npx maquininha`.
 - **[daylater](https://github.com/marden-melo/daylater).** Runs any Node.js app as if it were another date, to see what happens when a trial ends or a subscription renews. `npx daylater check npm test` finds the tests that will fail on a future date.
@@ -29,6 +31,6 @@ I work with TypeScript, React, React Native, Expo, Next.js, Node.js, Fastify, Po
 
 ## Em português
 
-Desenvolvo produtos completos em TypeScript: API, painel web e aplicativo. Se você trabalha com React Native, Fastify ou vídeo em tempo real, vamos conversar.
+Desenvolvo produtos completos em TypeScript: API, painel web e aplicativo. As minhas ferramentas de código aberto estão em [marden-melo.github.io/pt](https://marden-melo.github.io/pt/). Se você trabalha com React Native, Fastify ou vídeo em tempo real, vamos conversar.
 
 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/marden-melo/) ou por [email](mailto:mardenmelo1@gmail.com).
