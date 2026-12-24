@@ -16,7 +16,11 @@ I work with TypeScript, React, React Native, Expo, Next.js, Node.js, Fastify, Po
 
 - **[Hangup](https://github.com/marden-melo/hangup).** Breaks MCP connections on purpose and measures how long your AI agent stays stuck. Try it with `npx hangup`. There are [open tasks](https://github.com/marden-melo/hangup/issues) if you want to help.
 - **[maquininha](https://github.com/marden-melo/maquininha).** A fake Mercado Pago and Asaas on your computer, to test Pix, monthly Pix subscriptions, cards and payment notices without an account. Try it with `npx maquininha`.
-- **[daylater](https://github.com/marden-melo/daylater).** Runs any Node.js app as if it were another date, to see what happens when a trial ends or a subscription renews. Try it with `npx daylater +31d npm run dev`.
+- **[daylater](https://github.com/marden-melo/daylater).** Runs any Node.js app as if it were another date, to see what happens when a trial ends or a subscription renews. `npx daylater check npm test` finds the tests that will fail on a future date.
+- **[upsertmany](https://github.com/marden-melo/upsertmany).** Adds a typed `upsertMany` to Prisma 7 with PostgreSQL: creates the rows that are new and updates the ones that exist, all or nothing. Install it with `npm install prisma-extension-upsertmany`.
+- **[whoknows](https://github.com/marden-melo/whoknows).** Runs a Node.js app and shows which personal data it sends to other services. Try it with `npx whoknows -- npm run dev`.
+- **[lastorders](https://github.com/marden-melo/lastorders).** Counts the requests that a server loses when a deploy stops it, in any language. Try it with `npx lastorders -- node server.js`.
+- **[onhold](https://github.com/marden-melo/onhold).** Shows which outgoing calls of a Node.js app can wait forever when a service stops answering.
 - **[notinha](https://github.com/marden-melo/notinha).** A fake version of Brazil's national service invoice API on your computer, to test what your system does when the answer never arrives. Try it with `npx notinha`.
 - **[kyberscope](https://github.com/marden-melo/kyberscope).** Shows which connections of a Node.js app already use post-quantum key exchange, and why the others don't.
 - **[pagou](https://github.com/marden-melo/pagou).** Receives payment notices from seven services used in Brazil, checks each one with the provider and runs your code once per payment.
